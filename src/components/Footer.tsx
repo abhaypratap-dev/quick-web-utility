@@ -1,0 +1,216 @@
+import Link from "next/link";
+import { Zap, Mail, Phone, MapPin } from "lucide-react";
+
+export default function Footer() {
+  return (
+    <footer style={{ background: "var(--gray-900)", color: "white" }}>
+      {/* CTA Banner */}
+      <div
+        style={{
+          background: "linear-gradient(135deg, var(--primary), var(--primary-dark))",
+          padding: "48px 0",
+          textAlign: "center",
+        }}
+      >
+        <div className="container">
+          <h2 style={{ fontSize: 28, fontWeight: 700, marginBottom: 8 }}>
+            Join Thousands Already Earning with QuickZaps
+          </h2>
+          <p style={{ fontSize: 16, opacity: 0.9, marginBottom: 24 }}>
+            Turn your shop into a one-stop digital service center
+          </p>
+          <Link
+            href="/contact-us"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 8,
+              padding: "14px 32px",
+              background: "white",
+              color: "var(--primary-dark)",
+              borderRadius: 50,
+              fontWeight: 600,
+              fontSize: 16,
+              textDecoration: "none",
+              transition: "transform 0.2s",
+            }}
+          >
+            Contact Us
+          </Link>
+        </div>
+      </div>
+
+      {/* Footer Content */}
+      <div className="container" style={{ padding: "64px 24px 32px" }}>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+            gap: 48,
+            marginBottom: 48,
+          }}
+        >
+          {/* Brand */}
+          <div>
+            <Link
+              href="/"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 8,
+                textDecoration: "none",
+                fontWeight: 700,
+                fontSize: 22,
+                color: "white",
+                marginBottom: 16,
+              }}
+            >
+              <Zap size={24} color="var(--primary)" fill="var(--primary)" />
+              QuickZaps
+            </Link>
+            <p style={{ color: "var(--gray-400)", fontSize: 14, lineHeight: 1.8 }}>
+              Empowering local shops and entrepreneurs with essential digital financial services.
+            </p>
+            <div style={{ marginTop: 20, display: "flex", flexDirection: "column", gap: 8 }}>
+              <span style={{ display: "flex", alignItems: "center", gap: 8, color: "var(--gray-400)", fontSize: 14 }}>
+                <Mail size={14} /> info@quickzaps.in
+              </span>
+              <span style={{ display: "flex", alignItems: "center", gap: 8, color: "var(--gray-400)", fontSize: 14 }}>
+                <Phone size={14} /> +91 979-995-1484
+              </span>
+              <span style={{ display: "flex", alignItems: "start", gap: 8, color: "var(--gray-400)", fontSize: 14 }}>
+                <MapPin size={14} style={{ flexShrink: 0, marginTop: 2 }} /> 929 Bhutani Alphathum, Sector 90, Noida, UP
+              </span>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4
+              style={{
+                fontSize: 14,
+                fontWeight: 600,
+                textTransform: "uppercase",
+                letterSpacing: 1,
+                color: "var(--gray-300)",
+                marginBottom: 20,
+              }}
+            >
+              Quick Links
+            </h4>
+            {[
+              { label: "Home", href: "/" },
+              { label: "About Us", href: "/about-us" },
+              { label: "Services", href: "/services" },
+              { label: "Contact Us", href: "/contact-us" },
+              { label: "Reviews", href: "/reviews" },
+            ].map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                style={{
+                  display: "block",
+                  padding: "6px 0",
+                  color: "var(--gray-400)",
+                  textDecoration: "none",
+                  fontSize: 14,
+                  transition: "color 0.2s",
+                }}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+
+          {/* Policies */}
+          <div>
+            <h4
+              style={{
+                fontSize: 14,
+                fontWeight: 600,
+                textTransform: "uppercase",
+                letterSpacing: 1,
+                color: "var(--gray-300)",
+                marginBottom: 20,
+              }}
+            >
+              Policies
+            </h4>
+            {[
+              { label: "Privacy Policy", href: "/privacy-policy" },
+              { label: "Terms & Conditions", href: "/terms-and-conditions" },
+              { label: "Chargeback & Refund Policy", href: "/chargeback-refund-policy" },
+              { label: "Grievance", href: "/grievance" },
+              { label: "Risk Management", href: "/risk-management" },
+            ].map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                style={{
+                  display: "block",
+                  padding: "6px 0",
+                  color: "var(--gray-400)",
+                  textDecoration: "none",
+                  fontSize: 14,
+                  transition: "color 0.2s",
+                }}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+
+          {/* Company */}
+          <div>
+            <h4
+              style={{
+                fontSize: 14,
+                fontWeight: 600,
+                textTransform: "uppercase",
+                letterSpacing: 1,
+                color: "var(--gray-300)",
+                marginBottom: 20,
+              }}
+            >
+              Company
+            </h4>
+            {[
+              { label: "Business Profile", href: "/business-profile" },
+              { label: "Company Profile", href: "/company-profile" },
+              { label: "Agreements", href: "/agreements" },
+              { label: "Blogs", href: "/blogs" },
+              { label: "Careers", href: "/careers" },
+            ].map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                style={{
+                  display: "block",
+                  padding: "6px 0",
+                  color: "var(--gray-400)",
+                  textDecoration: "none",
+                  fontSize: 14,
+                  transition: "color 0.2s",
+                }}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div
+          style={{
+            borderTop: "1px solid rgba(255,255,255,0.1)",
+            paddingTop: 24,
+            textAlign: "center",
+            color: "var(--gray-500)",
+            fontSize: 14,
+          }}
+        >
+          QuickZaps Business Solution Private Limited &copy; {new Date().getFullYear()}. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  );
+}
