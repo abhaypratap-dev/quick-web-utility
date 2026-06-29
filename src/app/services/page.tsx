@@ -5,23 +5,22 @@ import { ArrowRight, CheckCircle, Plane, Monitor, Banknote, Receipt, Smartphone 
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "QuickZaps offers Travel, ERP, Financial Services, Quick Bill Payment, and Recharge Exchange — all from one platform.",
+  description: "QuickZaps offers Travel, ERP, Financial Services, Quick Bill Payment, and Quick Recharge Trade — all from one platform.",
 };
 
 const services = [
   {
     icon: <Smartphone size={36} color="var(--primary)" />,
-    title: "Recharge Exchange",
-    tagline: "Instant Mobile, DTH & OTT Recharges",
-    desc: "Our flagship recharge platform lets agents recharge prepaid/postpaid mobile phones, DTH connections, and OTT subscriptions across all major operators. RESTful APIs deliver the fastest response for web and mobile integrations.",
+    title: "Quick Recharge Trade",
+    tagline: "Buy & Sell Mobile & DTH Operator Stock",
+    desc: "India's No.1 Secured Platform for Buy & Sell Mobile & DTH Operator Stock. RESTful APIs deliver the fastest response for web and mobile integrations.",
     points: [
       "All major telecom operators supported",
       "DTH recharge for Tata Play, Airtel, Dish TV & more",
-      "OTT subscription plans (Netflix, Hotstar, etc.)",
-      "24x7 support with instant commission payouts",
+      "24x7 support",
     ],
     ideal: "Retailers, mobile shops, and API integrators looking for reliable recharge solutions.",
-    href: "/recharge-exchange",
+    href: "/quick-recharge-trade",
     highlight: true,
   },
   {
@@ -169,7 +168,7 @@ export default function ServicesPage() {
                   </p>
                   {s.highlight && (
                     <Link href={s.href} className="btn-primary" style={{ fontSize: 14, padding: "10px 24px" }}>
-                      Explore Recharge Exchange <ArrowRight size={16} />
+                      Explore Quick Recharge Trade <ArrowRight size={16} />
                     </Link>
                   )}
                 </div>

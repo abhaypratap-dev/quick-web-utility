@@ -19,9 +19,9 @@ import {
 const services = [
   {
     icon: <Smartphone size={32} color="var(--primary)" />,
-    title: "Recharge Exchange",
-    desc: "Instant Mobile, DTH & OTT recharges across all major operators. Our flagship platform with RESTful APIs for fastest response.",
-    href: "/recharge-exchange",
+    title: "Quick Recharge Trade",
+    desc: "India's No.1 Secured Platform for Buy & Sell Mobile & DTH Operator Stock. RESTful APIs for fastest response.",
+    href: "/quick-recharge-trade",
     highlight: true,
   },
   {
@@ -217,13 +217,13 @@ export default function Home() {
             <Zap size={14} /> Featured Product
           </div>
           <h2 style={{ fontSize: 36, fontWeight: 800, marginBottom: 12 }}>
-            Recharge Exchange
+            Quick Recharge Trade
           </h2>
           <p style={{ fontSize: 18, opacity: 0.9, maxWidth: 550, margin: "0 auto 28px", lineHeight: 1.6 }}>
-            Instant Mobile, DTH & OTT recharges across all major operators. 24x7 support, RESTful APIs, and the fastest response times in the industry.
+            India&apos;s No.1 Secured Platform for Buy &amp; Sell Mobile &amp; DTH Operator Stock. 24x7 support, RESTful APIs, and the fastest response times in the industry.
           </p>
           <Link
-            href="/recharge-exchange"
+            href="/quick-recharge-trade"
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -237,7 +237,7 @@ export default function Home() {
               textDecoration: "none",
             }}
           >
-            Explore Recharge Exchange <ArrowRight size={18} />
+            Explore Quick Recharge Trade <ArrowRight size={18} />
           </Link>
         </div>
       </section>

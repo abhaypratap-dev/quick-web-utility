@@ -17,13 +17,12 @@ export const metadata: Metadata = {
     template: "%s | QuickZaps",
   },
   description:
-    "Empower your shop with QuickZaps — offer Recharge Exchange, Travel, ERP, Financial Services & Bill Payments. Earn more while serving your local community.",
+    "Empower your shop with QuickZaps — offer Quick Recharge Trade, Travel, ERP, Financial Services & Bill Payments. Earn more while serving your local community.",
   keywords: [
     "QuickZaps",
-    "recharge exchange",
+    "quick recharge trade",
     "mobile recharge",
     "DTH recharge",
-    "OTT recharge",
     "bill payments",
     "travel bookings",
     "insurance",
@@ -39,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QuickZaps - Banking, Bill Payments & More",
     description:
-      "Empower your shop with QuickZaps — offer Recharge Exchange, Travel, ERP, Financial Services & Bill Payments.",
+      "Empower your shop with QuickZaps — offer Quick Recharge Trade, Travel, ERP, Financial Services & Bill Payments.",
     type: "website",
     url: "https://quickzaps.in",
     siteName: "QuickZaps",
@@ -49,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "QuickZaps - Banking, Bill Payments & More",
     description:
-      "Empower your shop with QuickZaps — offer Recharge Exchange, Travel, ERP, Financial Services & Bill Payments.",
+      "Empower your shop with QuickZaps — offer Quick Recharge Trade, Travel, ERP, Financial Services & Bill Payments.",
   },
   robots: {
     index: true,
@@ -59,6 +58,10 @@ export const metadata: Metadata = {
       follow: true,
       "max-image-preview": "large",
     },
+  },
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
   alternates: {
     canonical: "https://quickzaps.in",

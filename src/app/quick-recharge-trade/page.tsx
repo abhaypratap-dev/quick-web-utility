@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   Smartphone,
   Tv,
-  PlayCircle,
   ArrowRight,
   Headphones,
   Zap,
@@ -16,11 +15,11 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Recharge Exchange",
-  description: "QuickZaps Recharge Exchange — instant Mobile, DTH & OTT recharges with 24x7 support, RESTful APIs, and the fastest response times.",
+  title: "Quick Recharge Trade",
+  description: "India's No.1 Secured Platform for Buy & Sell Mobile & DTH Operator Stock. 24x7 support, RESTful APIs, and the fastest response times.",
 };
 
-export default function RechargeExchangePage() {
+export default function QuickRechargeTradePage() {
   return (
     <>
       {/* Hero */}
@@ -84,14 +83,14 @@ export default function RechargeExchangePage() {
               </div>
               <h1
                 style={{
-                  fontSize: 48,
+                  fontSize: 44,
                   fontWeight: 800,
                   lineHeight: 1.15,
                   marginBottom: 20,
                 }}
               >
-                Welcome to{" "}
-                <span style={{ color: "#4ade80" }}>Recharge Exchange</span>
+                India&apos;s No.1 Secured Platform for{" "}
+                <span style={{ color: "#4ade80" }}>Buy &amp; Sell Mobile &amp; DTH Operator Stock</span>
               </h1>
               <p
                 style={{
@@ -102,7 +101,7 @@ export default function RechargeExchangePage() {
                   maxWidth: 500,
                 }}
               >
-                Since the telecommunication industry came into being, it has become a vital part of daily life and emerged as a major direct communication channel for the common man. Our single platform for recharges makes these services conveniently accessible to all. QuickZaps Recharge Exchange is a trusted name in the domain. We believe in the best service to make the platform reliable.
+                Since the telecommunication industry came into being, it has become a vital part of daily life. Our single platform for recharges makes these services conveniently accessible to all. Quick Recharge Trade is a trusted name in the domain. We believe in the best service to make the platform reliable.
               </p>
               <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
                 <Link href="/contact-us" className="btn-primary">
@@ -142,7 +141,7 @@ export default function RechargeExchangePage() {
               {[
                 { icon: <Smartphone size={28} />, label: "Mobile Recharge", sub: "All Operators" },
                 { icon: <Tv size={28} />, label: "DTH Recharge", sub: "Tata Play, Airtel, Dish TV" },
-                { icon: <PlayCircle size={28} />, label: "OTT Plans", sub: "Netflix, Hotstar & more" },
+                { icon: <Shield size={28} />, label: "Secured Platform", sub: "Buy & Sell Stock" },
                 { icon: <Zap size={28} />, label: "API Integration", sub: "RESTful APIs" },
               ].map((item) => (
                 <div
@@ -184,7 +183,7 @@ export default function RechargeExchangePage() {
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-label">Why Choose Us</span>
-            <h2 className="section-title">Built for Speed, Scale & Reliability</h2>
+            <h2 className="section-title">Built for Speed, Scale &amp; Reliability</h2>
           </div>
           <div
             style={{
@@ -268,12 +267,6 @@ export default function RechargeExchangePage() {
                 title: "DTH Recharge",
                 desc: "Recharge DTH connections for Tata Play, Airtel Digital TV, Dish TV, Sun Direct, and more. Help your customers stay entertained without visiting service centers.",
                 points: ["All DTH providers", "Channel pack selection", "Real-time activation"],
-              },
-              {
-                icon: <PlayCircle size={28} color="var(--primary)" />,
-                title: "OTT Subscriptions",
-                desc: "Enable subscription payments for Netflix, Disney+ Hotstar, Amazon Prime, SonyLIV, and other OTT platforms. A growing market with high customer demand.",
-                points: ["Major OTT platforms", "Subscription & top-up plans", "Growing revenue stream"],
               },
             ].map((s) => (
               <div key={s.title} className="card">

@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about-us",
     "/services",
-    "/recharge-exchange",
+    "/quick-recharge-trade",
     "/contact-us",
     "/blogs",
     "/reviews",
@@ -27,6 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified,
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : route === "/recharge-exchange" ? 0.9 : 0.7,
+    priority: route === "" ? 1 : route === "/quick-recharge-trade" ? 0.9 : 0.7,
   }));
 }

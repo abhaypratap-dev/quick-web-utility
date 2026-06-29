@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Zap, Mail, Phone, MapPin } from "lucide-react";
+import Image from "next/image";
+import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -65,7 +66,7 @@ export default function Footer() {
                 marginBottom: 16,
               }}
             >
-              <Zap size={24} color="var(--primary)" fill="var(--primary)" />
+              <Image src="/logo-icon.png" alt="QuickZaps" width={32} height={32} style={{ height: 28, width: "auto" }} />
               QuickZaps
             </Link>
             <p style={{ color: "var(--gray-400)", fontSize: 14, lineHeight: 1.8 }}>

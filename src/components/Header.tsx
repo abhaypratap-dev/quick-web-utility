@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
-import { Menu, X, ChevronDown, ExternalLink, Zap } from "lucide-react";
+import { Menu, X, ChevronDown, ExternalLink } from "lucide-react";
 
 const navLinks: { label: string; href: string; highlight?: boolean }[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about-us" },
   { label: "Services", href: "/services" },
-  { label: "Recharge Exchange", href: "/recharge-exchange", highlight: true },
+  { label: "Quick Recharge Trade", href: "/quick-recharge-trade", highlight: true },
   { label: "Blog", href: "/blogs" },
 ];
 
@@ -60,8 +61,7 @@ export default function Header() {
             color: "var(--gray-900)",
           }}
         >
-          <Zap size={28} color="var(--primary)" fill="var(--primary)" />
-          QuickZaps
+          <Image src="/logo-full.png" alt="QuickZaps" width={180} height={45} style={{ height: 40, width: "auto" }} priority />
         </Link>
 
         {/* Desktop Nav */}
