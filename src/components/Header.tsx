@@ -61,7 +61,7 @@ export default function Header() {
             color: "var(--gray-900)",
           }}
         >
-          <Image src="/logo-full.png" alt="QuickZaps" width={180} height={45} style={{ height: 40, width: "auto" }} priority />
+          <Image src="/logo-full.png" alt="QuickZaps" width={200} height={62} style={{ height: 48, width: "auto" }} priority />
         </Link>
 
         {/* Desktop Nav */}
