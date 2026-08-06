@@ -7,7 +7,7 @@ import { services } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "QuickZaps offers AEPS, Domestic Money Transfer, Cash Deposit & Withdrawal, Mini ATM, Bill Payments, Recharge, Travel, Insurance & ERP — all from one platform.",
+    "QuickZaps offers AEPS, Domestic Money Transfer, Cash Deposit & Withdrawal, mATM, Bill Payments, Recharge, Travel, Insurance & ERP — all from one platform.",
 };
 
 export default function ServicesPage() {
