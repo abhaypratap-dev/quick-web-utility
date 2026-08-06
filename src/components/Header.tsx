@@ -9,6 +9,7 @@ const navLinks: { label: string; href: string; highlight?: boolean }[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about-us" },
   { label: "Services", href: "/services" },
+  { label: "AEPS", href: "/aeps" },
   { label: "Quick Recharge Trade", href: "/quick-recharge-trade", highlight: true },
   { label: "Blog", href: "/blogs" },
 ];
@@ -34,7 +35,7 @@ export default function Header() {
         position: "sticky",
         top: 0,
         zIndex: 100,
-        background: "rgba(255,255,255,0.95)",
+        background: "rgba(255,255,255,0.92)",
         backdropFilter: "blur(12px)",
         borderBottom: "1px solid var(--gray-200)",
       }}
@@ -58,7 +59,7 @@ export default function Header() {
             textDecoration: "none",
             fontWeight: 700,
             fontSize: 24,
-            color: "var(--gray-900)",
+            color: "var(--navy)",
           }}
         >
           <Image src="/logo-full.png" alt="QuickZaps" width={200} height={62} style={{ height: 48, width: "auto" }} priority />
@@ -69,7 +70,7 @@ export default function Header() {
           style={{
             display: "flex",
             alignItems: "center",
-            gap: 32,
+            gap: 26,
           }}
           className="desktop-nav"
         >

@@ -1,25 +1,30 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { DM_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-const inter = Inter({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-dm-sans",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://quickzaps.in"),
+  metadataBase: new URL("https://quickzaps.net"),
   title: {
     default: "QuickZaps - Banking, Bill Payments & More",
     template: "%s | QuickZaps",
   },
   description:
-    "Empower your shop with QuickZaps — offer Quick Recharge Trade, Travel, ERP, Financial Services & Bill Payments. Earn more while serving your local community.",
+    "Empower your shop with QuickZaps — offer AEPS, Banking, Money Transfer, Bill Payments, Recharge, Travel & more. Earn more while serving your local community.",
   keywords: [
     "QuickZaps",
+    "AEPS",
+    "Aadhaar Enabled Payment System",
+    "domestic money transfer",
+    "mini ATM",
+    "cash withdrawal",
     "quick recharge trade",
     "mobile recharge",
     "DTH recharge",
@@ -38,9 +43,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QuickZaps - Banking, Bill Payments & More",
     description:
-      "Empower your shop with QuickZaps — offer Quick Recharge Trade, Travel, ERP, Financial Services & Bill Payments.",
+      "Empower your shop with QuickZaps — offer AEPS, Banking, Money Transfer, Bill Payments, Recharge & Travel.",
     type: "website",
-    url: "https://quickzaps.in",
+    url: "https://quickzaps.net",
     siteName: "QuickZaps",
     locale: "en_IN",
   },
@@ -48,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "QuickZaps - Banking, Bill Payments & More",
     description:
-      "Empower your shop with QuickZaps — offer Quick Recharge Trade, Travel, ERP, Financial Services & Bill Payments.",
+      "Empower your shop with QuickZaps — offer AEPS, Banking, Money Transfer, Bill Payments, Recharge & Travel.",
   },
   robots: {
     index: true,
@@ -64,7 +69,7 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   alternates: {
-    canonical: "https://quickzaps.in",
+    canonical: "https://quickzaps.net",
   },
 };
 
@@ -74,7 +79,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={inter.variable} data-scroll-behavior="smooth">
+    <html lang="en" className={dmSans.variable} data-scroll-behavior="smooth">
       <body style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
         <Header />
         <main style={{ flex: 1 }}>{children}</main>

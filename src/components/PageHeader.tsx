@@ -9,8 +9,8 @@ export default function PageHeader({ label, title, subtitle, lastUpdated }: Page
   return (
     <section
       style={{
-        background: "linear-gradient(135deg, var(--gray-50), var(--primary-light))",
-        padding: "80px 0 60px",
+        background: "linear-gradient(160deg, var(--primary-bg) 0%, #ffffff 60%, var(--cream) 100%)",
+        padding: "88px 0 64px",
         textAlign: "center",
       }}
     >
@@ -23,10 +23,11 @@ export default function PageHeader({ label, title, subtitle, lastUpdated }: Page
         {label && <span className="section-label">{label}</span>}
         <h1
           style={{
-            fontSize: 42,
+            fontSize: 46,
             fontWeight: 700,
-            color: "var(--gray-900)",
-            lineHeight: 1.2,
+            color: "var(--navy)",
+            lineHeight: 1.12,
+            letterSpacing: "-0.02em",
             maxWidth: 700,
             margin: "0 auto 16px",
           }}

@@ -2,24 +2,37 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-  --primary: #16a34a;
-  --primary-dark: #15803d;
-  --primary-light: #f0fdf4;
-  --secondary: #1e293b;
-  --accent: #0ea5e9;
-  --gray-50: #f8fafc;
-  --gray-100: #f1f5f9;
-  --gray-200: #e2e8f0;
-  --gray-300: #cbd5e1;
-  --gray-400: #94a3b8;
-  --gray-500: #64748b;
-  --gray-600: #475569;
-  --gray-700: #334155;
-  --gray-800: #1e293b;
-  --gray-900: #0f172a;
-  --green-500: #22c55e;
-  --radius: 12px;
+  --foreground: #1f1f1f;
+
+  /* Brand — deep forest green */
+  --primary: #1d6f47;
+  --primary-dark: #083c2f;
+  --primary-soft: #4f926b;
+  --primary-light: #d1fae0;
+  --primary-bg: #f5fff9;
+
+  /* Supporting */
+  --navy: #152140;
+  --navy-deep: #13203c;
+  --navy-soft: #212a40;
+  --cream: #f7eedc;
+
+  --secondary: var(--navy);
+  --accent: var(--primary-soft);
+
+  --gray-50: #fafafa;
+  --gray-100: #f2f2f2;
+  --gray-200: #e6e6e6;
+  --gray-300: #d8d8d8;
+  --gray-400: #999999;
+  --gray-500: #707070;
+  --gray-600: #636363;
+  --gray-700: #4a4d4c;
+  --gray-800: #292929;
+  --gray-900: #1f1f1f;
+
+  --radius: 16px;
+  --radius-lg: 24px;
 }
 
 @theme inline {
@@ -30,7 +43,9 @@
   --color-primary-light: var(--primary-light);
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-navy: var(--navy);
+  --color-cream: var(--cream);
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
 }
 
 * {
@@ -41,13 +56,16 @@
 
 html {
   scroll-behavior: smooth;
+  /* Keep anchored service sections clear of the sticky header. */
+  scroll-padding-top: 96px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
 .container {
@@ -57,24 +75,25 @@ body {
 }
 
 .section {
-  padding: 80px 0;
+  padding: 96px 0;
 }
 
 .section-label {
   display: inline-block;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--primary);
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
   margin-bottom: 12px;
 }
 
 .section-title {
-  font-size: 36px;
+  font-size: 40px;
   font-weight: 700;
   color: var(--gray-900);
-  line-height: 1.2;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   margin-bottom: 16px;
 }
 
@@ -85,11 +104,13 @@ body {
   margin: 0 auto;
 }
 
+/* ---------- Buttons ---------- */
+
 .btn-primary {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 14px 28px;
+  padding: 15px 30px;
   background: var(--primary);
   color: white;
   border: none;
@@ -98,29 +119,29 @@ body {
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
 }
 
 .btn-primary:hover {
   background: var(--primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(22, 163, 74, 0.3);
+  box-shadow: 0 10px 28px rgba(29, 111, 71, 0.28);
 }
 
 .btn-secondary {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 14px 28px;
-  background: transparent;
-  color: var(--gray-700);
-  border: 2px solid var(--gray-200);
+  padding: 15px 30px;
+  background: white;
+  color: var(--primary-dark);
+  border: 1.5px solid var(--gray-200);
   border-radius: 50px;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
 }
 
 .btn-secondary:hover {
@@ -129,25 +150,134 @@ body {
   transform: translateY(-2px);
 }
 
+/* Light button for use on dark/green backgrounds. */
+.btn-invert {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 15px 30px;
+  background: white;
+  color: var(--primary-dark);
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.btn-invert:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* ---------- Cards ---------- */
+
 .card {
   background: white;
   border-radius: var(--radius);
   padding: 32px;
   border: 1px solid var(--gray-200);
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
 }
 
 .card:hover {
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  border-color: var(--primary-light);
+  box-shadow: 0 14px 44px rgba(21, 33, 64, 0.09);
   transform: translateY(-4px);
 }
 
+.icon-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--primary-light);
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid var(--gray-200);
+  border-radius: 50px;
+  padding: 7px 18px;
+  font-size: 14px;
+  color: var(--gray-600);
+}
+
 .gradient-text {
-  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  background: linear-gradient(120deg, var(--primary), var(--primary-soft));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
+/* ---------- Service marquee ---------- */
+
+.marquee {
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  gap: 20px;
+  /* Fade the strip out at both edges. */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
+
+/* Width must equal the content width exactly, or the -100% translate below
+   overshoots and leaves a visible gap between the two copies. */
+.marquee-track {
+  display: flex;
+  flex-shrink: 0;
+  gap: 20px;
+  animation: marquee-scroll 46s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-reverse .marquee-track {
+  animation-direction: reverse;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    /* Track duplicated in markup: shift one full copy plus its trailing gap. */
+    transform: translateX(calc(-100% - 20px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  .marquee {
+    overflow-x: auto;
+  }
+}
+
+/* ---------- Policy pages ---------- */
 
 .policy-content {
   max-width: 800px;
@@ -182,7 +312,8 @@ body {
   margin-bottom: 16px;
 }
 
-.policy-content ul, .policy-content ol {
+.policy-content ul,
+.policy-content ol {
   padding-left: 24px;
   margin-bottom: 16px;
 }
@@ -195,7 +326,8 @@ body {
   list-style: decimal;
 }
 
-.policy-content ul li, .policy-content ol li {
+.policy-content ul li,
+.policy-content ol li {
   font-size: 16px;
   color: var(--gray-600);
   line-height: 1.8;
@@ -208,7 +340,7 @@ body {
 
 @media (max-width: 768px) {
   .section {
-    padding: 48px 0;
+    padding: 56px 0;
   }
   .section-title {
     font-size: 28px;

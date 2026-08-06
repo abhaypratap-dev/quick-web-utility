@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://quickzaps.in/sitemap.xml",
+    sitemap: "https://quickzaps.net/sitemap.xml",
   };
 }
