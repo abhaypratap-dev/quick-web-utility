@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  Zap,
   ArrowRight,
   Shield,
   Clock,
@@ -11,7 +10,7 @@ import {
   Star,
   ChevronDown,
 } from "lucide-react";
-import { services, featuredService } from "@/lib/services";
+import { services } from "@/lib/services";
 
 const features = [
   { icon: <Banknote size={22} />, text: "Zero Investment, High Earning Opportunity" },
@@ -47,18 +46,6 @@ const personas = [
     ideal: "Kirana Stores | Mobile Recharge Shops | Pharmacies | Travel Agents | Tailors | Hardware Stores",
     color: "var(--primary)",
   },
-  {
-    title: "Individuals",
-    desc: "Don't own a shop? No problem. With just a smartphone and the QuickZaps app, you can offer financial services from home or your existing micro-business. Empower your community and build a steady income stream on your terms.",
-    bullets: [
-      "Work from home or your local group",
-      "Start with zero investment",
-      "Earn from every service you offer",
-    ],
-    idealLabel: "Great for",
-    ideal: "Drivers | Society Workers | Freelancers | Self-Help Group Members | Griha Udyog Workers",
-    color: "var(--primary-soft)",
-  },
 ];
 
 const testimonials = [
@@ -91,7 +78,7 @@ const testimonials = [
 const faqs = [
   {
     q: "What is QuickZaps and how does it work?",
-    a: "QuickZaps is a digital services platform that lets retailers, distributors, and individuals offer services like AEPS, money transfers, bill payments, recharges, insurance, and travel bookings. You earn a commission on every transaction made through your account.",
+    a: "QuickZaps is a B2B digital services platform that lets retailers and distributors offer services like AEPS, money transfers, bill payments, recharges, insurance, and travel bookings. You earn a commission on every transaction made through your account.",
   },
   {
     q: "Do I need to invest money to start?",
@@ -103,7 +90,7 @@ const faqs = [
   },
   {
     q: "What kind of services can I provide with QuickZaps?",
-    a: "You can offer AEPS and Aadhaar-enabled withdrawals, domestic money transfer, cash deposit & withdrawal, Mini ATM, utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop or even from home.",
+    a: "You can offer AEPS and Aadhaar-enabled withdrawals, domestic money transfer, cash deposit & withdrawal, Mini ATM, utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop counter.",
   },
   {
     q: "How do I earn money with QuickZaps?",
@@ -129,31 +116,14 @@ function ServiceCard({ service }: { service: (typeof services)[number] }) {
         padding: 28,
         background: "white",
         borderRadius: "var(--radius)",
-        border: service.featured
-          ? "1.5px solid var(--primary)"
-          : "1px solid var(--gray-200)",
+        border: "1px solid var(--gray-200)",
         textDecoration: "none",
       }}
     >
-      <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 18 }}>
+      <div style={{ marginBottom: 18 }}>
         <div className="icon-badge" style={{ width: 48, height: 48, borderRadius: 12 }}>
           <Icon size={24} />
         </div>
-        {service.featured && (
-          <span
-            style={{
-              background: "var(--primary)",
-              color: "white",
-              padding: "3px 10px",
-              borderRadius: 12,
-              fontSize: 10,
-              fontWeight: 700,
-              letterSpacing: 0.8,
-            }}
-          >
-            FEATURED
-          </span>
-        )}
       </div>
       <h3
         style={{
@@ -268,13 +238,6 @@ export default function Home() {
             <Link href="/contact-us" className="btn-primary">
               Become an Agent <ArrowRight size={18} />
             </Link>
-            <Link
-              href="https://play.google.com/store/apps/details?id=com.india.quickzaps"
-              target="_blank"
-              className="btn-secondary"
-            >
-              Download App <ArrowRight size={18} />
-            </Link>
           </div>
         </div>
       </section>
@@ -296,63 +259,6 @@ export default function Home() {
         <div style={{ textAlign: "center", marginTop: 48 }}>
           <Link href="/services" className="btn-secondary">
             View All Services <ArrowRight size={18} />
-          </Link>
-        </div>
-      </section>
-
-      {/* Featured product */}
-      <section
-        className="section"
-        style={{
-          background:
-            "linear-gradient(135deg, var(--primary-dark), var(--primary) 70%)",
-          color: "white",
-          textAlign: "center",
-        }}
-      >
-        <div className="container">
-          <div
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 8,
-              background: "rgba(255,255,255,0.16)",
-              borderRadius: 50,
-              padding: "7px 18px",
-              fontSize: 12,
-              fontWeight: 600,
-              marginBottom: 22,
-              textTransform: "uppercase",
-              letterSpacing: 1.2,
-            }}
-          >
-            <Zap size={14} /> Featured Product
-          </div>
-          <h2
-            style={{
-              fontSize: 40,
-              fontWeight: 700,
-              marginBottom: 14,
-              letterSpacing: "-0.02em",
-            }}
-          >
-            {featuredService.title}
-          </h2>
-          <p
-            style={{
-              fontSize: 18,
-              opacity: 0.92,
-              maxWidth: 620,
-              margin: "0 auto 30px",
-              lineHeight: 1.65,
-            }}
-          >
-            India&apos;s No.1 Secured Platform for Buy &amp; Sell Mobile &amp; DTH
-            Operator Stock. 24x7 support, RESTful APIs, and the fastest response
-            times in the industry.
-          </p>
-          <Link href={featuredService.href} className="btn-invert">
-            Explore Quick Recharge Trade <ArrowRight size={18} />
           </Link>
         </div>
       </section>

@@ -1,5 +1,4 @@
 import {
-  TrendingUp,
   Fingerprint,
   Send,
   Landmark,
@@ -24,29 +23,9 @@ export interface Service {
   points: string[];
   ideal: string;
   href: string;
-  featured?: boolean;
 }
 
 export const services: Service[] = [
-  {
-    slug: "quick-recharge-trade",
-    icon: TrendingUp,
-    title: "Quick Recharge Trade",
-    tagline: "Buy & Sell Mobile & DTH Operator Stock",
-    short:
-      "India's No.1 secured platform to buy & sell mobile and DTH operator stock, with RESTful APIs built for the fastest response.",
-    desc: "India's No.1 Secured Platform for Buy & Sell Mobile & DTH Operator Stock. RESTful APIs deliver the fastest response for web and mobile integrations.",
-    points: [
-      "All major telecom operators supported",
-      "DTH stock for Tata Play, Airtel, Dish TV & more",
-      "RESTful APIs for web and mobile integration",
-      "24x7 support",
-    ],
-    ideal:
-      "Retailers, mobile shops, and API integrators looking for reliable recharge stock.",
-    href: "/quick-recharge-trade",
-    featured: true,
-  },
   {
     slug: "aeps",
     icon: Fingerprint,
@@ -208,5 +187,3 @@ export const services: Service[] = [
     href: "/services#erp",
   },
 ];
-
-export const featuredService = services.find((s) => s.featured)!;

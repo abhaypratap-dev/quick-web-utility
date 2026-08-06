@@ -10,7 +10,6 @@ const navLinks: { label: string; href: string; highlight?: boolean }[] = [
   { label: "About", href: "/about-us" },
   { label: "Services", href: "/services" },
   { label: "AEPS", href: "/aeps" },
-  { label: "Quick Recharge Trade", href: "/quick-recharge-trade", highlight: true },
   { label: "Blog", href: "/blogs" },
 ];
 

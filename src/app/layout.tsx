@@ -25,7 +25,6 @@ export const metadata: Metadata = {
     "domestic money transfer",
     "mini ATM",
     "cash withdrawal",
-    "quick recharge trade",
     "mobile recharge",
     "DTH recharge",
     "bill payments",
