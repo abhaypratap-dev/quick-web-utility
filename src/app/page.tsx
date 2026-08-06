@@ -90,7 +90,7 @@ const faqs = [
   },
   {
     q: "What kind of services can I provide with QuickZaps?",
-    a: "You can offer AEPS and Aadhaar-enabled withdrawals, domestic money transfer, cash deposit & withdrawal, Mini ATM, utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop counter.",
+    a: "You can offer AEPS and Aadhaar-enabled withdrawals, domestic money transfer, cash deposit & withdrawal, mATM (Micro ATM), utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop counter.",
   },
   {
     q: "How do I earn money with QuickZaps?",

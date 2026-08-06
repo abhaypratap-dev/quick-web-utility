@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about-us",
     "/services",
     "/aeps",
+    "/matm",
     "/contact-us",
     "/blogs",
     "/reviews",
@@ -27,6 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified,
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : route === "/aeps" ? 0.9 : 0.7,
+    priority: route === "" ? 1 : route === "/aeps" || route === "/matm" ? 0.9 : 0.7,
   }));
 }

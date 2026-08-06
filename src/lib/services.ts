@@ -82,22 +82,23 @@ export const services: Service[] = [
     href: "/services#cash-deposit-withdrawal",
   },
   {
-    slug: "mini-atm",
+    slug: "matm",
     icon: CreditCard,
-    title: "Mini ATM at Your Shop",
+    title: "Micro ATM (mATM)",
     tagline: "Card-Based Withdrawal, No ATM Needed",
     short:
-      "Turn your shop into a Mini ATM. Customers withdraw cash with their debit card while you earn commission.",
-    desc: "Turn your shop into a Mini ATM. Let customers withdraw cash using their debit card — earn commission while helping people access money close to home.",
+      "Turn your shop into a Micro ATM. Customers withdraw cash with their debit card while you earn commission.",
+    desc: "Turn your shop into a Micro ATM. Let customers withdraw cash, check balance, and deposit money using any bank's debit card — earn commission while helping people access banking close to home.",
     points: [
       "Debit card cash withdrawal via micro-ATM device",
       "Balance enquiry for any bank card",
+      "Cash deposit against a linked bank account",
       "Printed or SMS receipt for every transaction",
-      "Commission on every withdrawal",
+      "Commission on every transaction",
     ],
     ideal:
       "Retailers in towns and villages where the nearest ATM is far away or often out of cash.",
-    href: "/services#mini-atm",
+    href: "/matm",
   },
   {
     slug: "bill-payments",
