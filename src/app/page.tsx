@@ -2,9 +2,6 @@ import Link from "next/link";
 import {
   Zap,
   ArrowRight,
-  Receipt,
-  Smartphone,
-  Plane,
   Shield,
   Clock,
   BadgeCheck,
@@ -13,50 +10,55 @@ import {
   Building2,
   Star,
   ChevronDown,
-  Monitor,
 } from "lucide-react";
-
-const services = [
-  {
-    icon: <Smartphone size={32} color="var(--primary)" />,
-    title: "Quick Recharge Trade",
-    desc: "India's No.1 Secured Platform for Buy & Sell Mobile & DTH Operator Stock. RESTful APIs for fastest response.",
-    href: "/quick-recharge-trade",
-    highlight: true,
-  },
-  {
-    icon: <Plane size={32} color="var(--primary)" />,
-    title: "Travel",
-    desc: "Book train tickets, flights, hotels, and holiday packages. Turn your shop into a full-service travel agency.",
-    href: "/services",
-  },
-  {
-    icon: <Monitor size={32} color="var(--primary)" />,
-    title: "ERP Solutions",
-    desc: "Tailored software for education, medical, and accounting — helping businesses digitize and improve efficiency.",
-    href: "/services",
-  },
-  {
-    icon: <Banknote size={32} color="var(--primary)" />,
-    title: "Financial Services",
-    desc: "Facilitate loans, insurance, and other financial products with paperless onboarding and instant processing.",
-    href: "/services",
-  },
-  {
-    icon: <Receipt size={32} color="var(--primary)" />,
-    title: "Quick Bill Payment",
-    desc: "Accept electricity, LIC premium, water, gas, and broadband bill payments via BBPS with 100+ billers.",
-    href: "/services",
-  },
-];
+import { services, featuredService } from "@/lib/services";
 
 const features = [
-  { icon: <Banknote size={24} />, text: "Zero Investment, High Earning Opportunity" },
-  { icon: <Clock size={24} />, text: "Instant Settlements, No Waiting Time" },
-  { icon: <BadgeCheck size={24} />, text: "Attractive Commission on Every Transaction" },
-  { icon: <Shield size={24} />, text: "Secure & Trusted Digital Platform" },
-  { icon: <Building2 size={24} />, text: "Over 100+ Billers & Banks" },
-  { icon: <Headphones size={24} />, text: "24×7 Customer Support" },
+  { icon: <Banknote size={22} />, text: "Zero Investment, High Earning Opportunity" },
+  { icon: <Clock size={22} />, text: "Instant Settlements, No Waiting Time" },
+  { icon: <BadgeCheck size={22} />, text: "Attractive Commission on Every Transaction" },
+  { icon: <Shield size={22} />, text: "Secure & Trusted Digital Platform" },
+  { icon: <Building2 size={22} />, text: "Over 100+ Billers & Banks" },
+  { icon: <Headphones size={22} />, text: "24×7 Customer Support" },
+];
+
+const personas = [
+  {
+    title: "Distributor",
+    desc: "Already working with retailers? Add QuickZaps to your distribution model and earn every time someone in your network provides a digital service. No stock, no logistics — just pure profit from every transaction across your chain.",
+    bullets: [
+      "Earn a % from every retailer's transaction",
+      "No physical goods or warehousing required",
+      "Scale your income without extra overhead",
+    ],
+    idealLabel: "Ideal for",
+    ideal: "Telecom Agents | FMCG Distributors | Pharma Reps | Retail Consultants | Channel Managers",
+    color: "var(--navy)",
+  },
+  {
+    title: "Retailer",
+    desc: "Offer essential digital services like money transfer, Aadhaar withdrawals, bill payments, and recharges directly from your shop. With QuickZaps, your store becomes a trusted service hub for your community — no extra investment required.",
+    bullets: [
+      "Serve your local customers with convenience",
+      "Earn commissions on every transaction",
+      "No working capital or inventory needed",
+    ],
+    idealLabel: "Perfect for",
+    ideal: "Kirana Stores | Mobile Recharge Shops | Pharmacies | Travel Agents | Tailors | Hardware Stores",
+    color: "var(--primary)",
+  },
+  {
+    title: "Individuals",
+    desc: "Don't own a shop? No problem. With just a smartphone and the QuickZaps app, you can offer financial services from home or your existing micro-business. Empower your community and build a steady income stream on your terms.",
+    bullets: [
+      "Work from home or your local group",
+      "Start with zero investment",
+      "Earn from every service you offer",
+    ],
+    idealLabel: "Great for",
+    ideal: "Drivers | Society Workers | Freelancers | Self-Help Group Members | Griha Udyog Workers",
+    color: "var(--primary-soft)",
+  },
 ];
 
 const testimonials = [
@@ -78,7 +80,7 @@ const testimonials = [
   },
   {
     name: "Mohammad Irfan",
-    text: "Customer ke liye har suvidha milti hai – cash deposit, withdraw, aur light bill sab QuickZaps se ho jaata hai.",
+    text: "Customer ke liye har suvidha milti hai – cash deposit, withdraw, aur light bill sab QuickZaps se ho jaata hai. Sabse asaan app hai.",
   },
   {
     name: "Pooja Verma",
@@ -89,34 +91,134 @@ const testimonials = [
 const faqs = [
   {
     q: "What is QuickZaps and how does it work?",
-    a: "QuickZaps is a digital services platform that lets retailers, distributors, and individuals offer services like bill payments, recharges, insurance, and travel bookings. You earn a commission on every transaction.",
+    a: "QuickZaps is a digital services platform that lets retailers, distributors, and individuals offer services like AEPS, money transfers, bill payments, recharges, insurance, and travel bookings. You earn a commission on every transaction made through your account.",
   },
   {
     q: "Do I need to invest money to start?",
     a: "No. There is zero investment required. All you need is a smartphone (or computer) and an internet connection to get started.",
   },
   {
+    q: "What is AEPS and do I need a special device?",
+    a: "AEPS (Aadhaar Enabled Payment System) lets your customers withdraw cash, check their balance, and transfer funds using just their Aadhaar number and fingerprint — no ATM card needed. You will need a certified biometric fingerprint scanner, which we help you source and set up.",
+  },
+  {
     q: "What kind of services can I provide with QuickZaps?",
-    a: "You can offer utility bill payments, mobile & DTH recharges, travel bookings, insurance services, and more — all from your shop or even from home.",
+    a: "You can offer AEPS and Aadhaar-enabled withdrawals, domestic money transfer, cash deposit & withdrawal, Mini ATM, utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop or even from home.",
   },
   {
     q: "How do I earn money with QuickZaps?",
-    a: "You earn attractive commissions on every transaction your customers make through QuickZaps. Distributors also earn a percentage from their retailers' transactions.",
+    a: "You earn attractive commissions on every transaction your customers make through QuickZaps. Distributors also earn a percentage from their retailers' transactions, helping you scale your income.",
   },
   {
     q: "Is QuickZaps safe and reliable?",
-    a: "Yes. QuickZaps is a secure and trusted digital platform, integrated with 100+ banks and billers. We provide 24×7 customer support.",
+    a: "Yes. QuickZaps is a secure and trusted digital platform, integrated with 100+ banks and billers. We also provide 24×7 customer support to help you and your customers anytime.",
   },
 ];
 
+/** One card in the scrolling service strip. */
+function ServiceCard({ service }: { service: (typeof services)[number] }) {
+  const Icon = service.icon;
+  return (
+    <Link
+      href={service.href}
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        width: 320,
+        flexShrink: 0,
+        padding: 28,
+        background: "white",
+        borderRadius: "var(--radius)",
+        border: service.featured
+          ? "1.5px solid var(--primary)"
+          : "1px solid var(--gray-200)",
+        textDecoration: "none",
+      }}
+    >
+      <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 18 }}>
+        <div className="icon-badge" style={{ width: 48, height: 48, borderRadius: 12 }}>
+          <Icon size={24} />
+        </div>
+        {service.featured && (
+          <span
+            style={{
+              background: "var(--primary)",
+              color: "white",
+              padding: "3px 10px",
+              borderRadius: 12,
+              fontSize: 10,
+              fontWeight: 700,
+              letterSpacing: 0.8,
+            }}
+          >
+            FEATURED
+          </span>
+        )}
+      </div>
+      <h3
+        style={{
+          fontSize: 18,
+          fontWeight: 700,
+          color: "var(--gray-900)",
+          marginBottom: 8,
+        }}
+      >
+        {service.title}
+      </h3>
+      <p
+        style={{
+          fontSize: 14,
+          color: "var(--gray-500)",
+          lineHeight: 1.65,
+          marginBottom: 18,
+          flex: 1,
+        }}
+      >
+        {service.short}
+      </p>
+      <span
+        style={{
+          display: "inline-flex",
+          alignItems: "center",
+          gap: 6,
+          fontSize: 14,
+          fontWeight: 600,
+          color: "var(--primary)",
+        }}
+      >
+        Know More <ArrowRight size={15} />
+      </span>
+    </Link>
+  );
+}
+
+/** Duplicated track so the CSS translate loops seamlessly. */
+function ServiceMarquee({ items, reverse }: { items: typeof services; reverse?: boolean }) {
+  return (
+    <div className={`marquee${reverse ? " marquee-reverse" : ""}`}>
+      {[0, 1].map((copy) => (
+        <div className="marquee-track" key={copy} aria-hidden={copy === 1}>
+          {items.map((s) => (
+            <ServiceCard key={s.slug} service={s} />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export default function Home() {
+  const rowOne = services.slice(0, 5);
+  const rowTwo = services.slice(5);
+
   return (
     <>
       {/* Hero */}
       <section
         style={{
-          background: "linear-gradient(135deg, #f0fdf4 0%, #ffffff 50%, #f0f9ff 100%)",
-          padding: "100px 0 80px",
+          background:
+            "linear-gradient(170deg, var(--primary-bg) 0%, #ffffff 55%, var(--cream) 100%)",
+          padding: "104px 0 88px",
           position: "relative",
           overflow: "hidden",
         }}
@@ -125,42 +227,30 @@ export default function Home() {
           className="container"
           style={{ textAlign: "center", position: "relative", zIndex: 1 }}
         >
-          <div
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 8,
-              background: "white",
-              border: "1px solid var(--gray-200)",
-              borderRadius: 50,
-              padding: "6px 16px",
-              fontSize: 14,
-              color: "var(--gray-600)",
-              marginBottom: 24,
-            }}
-          >
+          <div className="pill" style={{ marginBottom: 26 }}>
             <Star size={14} color="var(--primary)" fill="var(--primary)" />
             Chosen by 10,000+ Merchants
           </div>
           <h1
             style={{
-              fontSize: 52,
-              fontWeight: 800,
-              color: "var(--gray-900)",
-              lineHeight: 1.15,
-              maxWidth: 700,
-              margin: "0 auto 20px",
+              fontSize: 58,
+              fontWeight: 700,
+              color: "var(--navy)",
+              lineHeight: 1.08,
+              letterSpacing: "-0.03em",
+              maxWidth: 760,
+              margin: "0 auto 22px",
             }}
           >
-            Banking, Bill Payments & More{" "}
+            Banking, Bill Payments &amp; More{" "}
             <span className="gradient-text">All From Your Counter</span>
           </h1>
           <p
             style={{
               fontSize: 20,
               color: "var(--gray-500)",
-              maxWidth: 550,
-              margin: "0 auto 36px",
+              maxWidth: 560,
+              margin: "0 auto 38px",
               lineHeight: 1.6,
             }}
           >
@@ -189,11 +279,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Recharge Exchange Highlight */}
+      {/* Services marquee */}
+      <section className="section" style={{ background: "var(--primary-bg)" }}>
+        <div className="container" style={{ textAlign: "center", marginBottom: 48 }}>
+          <span className="section-label">Our Services</span>
+          <h2 className="section-title">Everything Your Counter Needs</h2>
+          <p className="section-subtitle">
+            From Aadhaar-enabled withdrawals to travel bookings — one platform,
+            every service your community asks for.
+          </p>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+          <ServiceMarquee items={rowOne} />
+          <ServiceMarquee items={rowTwo} reverse />
+        </div>
+        <div style={{ textAlign: "center", marginTop: 48 }}>
+          <Link href="/services" className="btn-secondary">
+            View All Services <ArrowRight size={18} />
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured product */}
       <section
         className="section"
         style={{
-          background: "linear-gradient(135deg, var(--primary), var(--primary-dark))",
+          background:
+            "linear-gradient(135deg, var(--primary-dark), var(--primary) 70%)",
           color: "white",
           textAlign: "center",
         }}
@@ -204,119 +316,44 @@ export default function Home() {
               display: "inline-flex",
               alignItems: "center",
               gap: 8,
-              background: "rgba(255,255,255,0.15)",
+              background: "rgba(255,255,255,0.16)",
               borderRadius: 50,
-              padding: "6px 16px",
-              fontSize: 13,
+              padding: "7px 18px",
+              fontSize: 12,
               fontWeight: 600,
-              marginBottom: 20,
+              marginBottom: 22,
               textTransform: "uppercase",
-              letterSpacing: 1,
+              letterSpacing: 1.2,
             }}
           >
             <Zap size={14} /> Featured Product
           </div>
-          <h2 style={{ fontSize: 36, fontWeight: 800, marginBottom: 12 }}>
-            Quick Recharge Trade
-          </h2>
-          <p style={{ fontSize: 18, opacity: 0.9, maxWidth: 550, margin: "0 auto 28px", lineHeight: 1.6 }}>
-            India&apos;s No.1 Secured Platform for Buy &amp; Sell Mobile &amp; DTH Operator Stock. 24x7 support, RESTful APIs, and the fastest response times in the industry.
-          </p>
-          <Link
-            href="/quick-recharge-trade"
+          <h2
             style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 8,
-              padding: "14px 32px",
-              background: "white",
-              color: "var(--primary-dark)",
-              borderRadius: 50,
-              fontWeight: 600,
-              fontSize: 16,
-              textDecoration: "none",
+              fontSize: 40,
+              fontWeight: 700,
+              marginBottom: 14,
+              letterSpacing: "-0.02em",
             }}
           >
+            {featuredService.title}
+          </h2>
+          <p
+            style={{
+              fontSize: 18,
+              opacity: 0.92,
+              maxWidth: 620,
+              margin: "0 auto 30px",
+              lineHeight: 1.65,
+            }}
+          >
+            India&apos;s No.1 Secured Platform for Buy &amp; Sell Mobile &amp; DTH
+            Operator Stock. 24x7 support, RESTful APIs, and the fastest response
+            times in the industry.
+          </p>
+          <Link href={featuredService.href} className="btn-invert">
             Explore Quick Recharge Trade <ArrowRight size={18} />
           </Link>
-        </div>
-      </section>
-
-      {/* Services */}
-      <section className="section" style={{ background: "var(--gray-50)" }}>
-        <div className="container">
-          <div style={{ textAlign: "center", marginBottom: 48 }}>
-            <span className="section-label">Our Services</span>
-            <h2 className="section-title">
-              Everything Your Business Needs
-            </h2>
-          </div>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
-              gap: 20,
-            }}
-          >
-            {services.map((s) => (
-              <Link
-                key={s.title}
-                href={s.href}
-                className="card"
-                style={{
-                  textAlign: "center",
-                  textDecoration: "none",
-                  border: s.highlight ? "2px solid var(--primary)" : "1px solid var(--gray-200)",
-                  position: "relative",
-                }}
-              >
-                {s.highlight && (
-                  <span
-                    style={{
-                      position: "absolute",
-                      top: -10,
-                      right: 16,
-                      background: "var(--primary)",
-                      color: "white",
-                      padding: "2px 12px",
-                      borderRadius: 12,
-                      fontSize: 11,
-                      fontWeight: 700,
-                    }}
-                  >
-                    FEATURED
-                  </span>
-                )}
-                <div
-                  style={{
-                    width: 64,
-                    height: 64,
-                    borderRadius: 16,
-                    background: "var(--primary-light)",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    margin: "0 auto 20px",
-                  }}
-                >
-                  {s.icon}
-                </div>
-                <h3
-                  style={{
-                    fontSize: 18,
-                    fontWeight: 600,
-                    color: "var(--gray-900)",
-                    marginBottom: 10,
-                  }}
-                >
-                  {s.title}
-                </h3>
-                <p style={{ fontSize: 14, color: "var(--gray-500)", lineHeight: 1.6 }}>
-                  {s.desc}
-                </p>
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -341,25 +378,13 @@ export default function Home() {
                   display: "flex",
                   alignItems: "center",
                   gap: 16,
-                  padding: "20px 24px",
-                  background: "var(--gray-50)",
-                  borderRadius: 12,
-                  border: "1px solid var(--gray-200)",
+                  padding: "22px 24px",
+                  background: "var(--primary-bg)",
+                  borderRadius: "var(--radius)",
+                  border: "1px solid var(--primary-light)",
                 }}
               >
-                <div
-                  style={{
-                    width: 48,
-                    height: 48,
-                    borderRadius: 12,
-                    background: "var(--primary-light)",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    color: "var(--primary)",
-                    flexShrink: 0,
-                  }}
-                >
+                <div className="icon-badge" style={{ width: 46, height: 46, borderRadius: 12 }}>
                   {f.icon}
                 </div>
                 <span style={{ fontWeight: 500, color: "var(--gray-700)", fontSize: 15 }}>
@@ -371,8 +396,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* How It Works */}
-      <section className="section" style={{ background: "var(--gray-50)" }}>
+      {/* How it works */}
+      <section className="section" style={{ background: "var(--cream)" }}>
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-label">How it works</span>
@@ -383,43 +408,21 @@ export default function Home() {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
               gap: 24,
             }}
           >
-            {[
-              {
-                title: "Distributor",
-                desc: "Already working with retailers? Add QuickZaps to your distribution model and earn every time someone in your network provides a digital service. No stock, no logistics — just pure profit.",
-                ideal: "Telecom Agents | FMCG Distributors | Pharma Reps | Channel Managers",
-                color: "#3b82f6",
-              },
-              {
-                title: "Retailer",
-                desc: "Offer essential digital services like bill payments and recharges directly from your shop. With QuickZaps, your store becomes a trusted service hub — no extra investment required.",
-                ideal: "Kirana Stores | Mobile Recharge Shops | Pharmacies | Travel Agents",
-                color: "var(--primary)",
-              },
-              {
-                title: "Individual",
-                desc: "Don't own a shop? No problem. With just a smartphone and the QuickZaps app, you can offer financial services from home. Empower your community and build a steady income.",
-                ideal: "Drivers | Freelancers | Self-Help Group Members | Society Workers",
-                color: "#22c55e",
-              },
-            ].map((item) => (
+            {personas.map((item) => (
               <div
                 key={item.title}
                 className="card"
-                style={{
-                  borderTop: `4px solid ${item.color}`,
-                  textAlign: "left",
-                }}
+                style={{ borderTop: `4px solid ${item.color}`, textAlign: "left" }}
               >
                 <h3
                   style={{
                     fontSize: 22,
                     fontWeight: 700,
-                    color: "var(--gray-900)",
+                    color: "var(--navy)",
                     marginBottom: 12,
                   }}
                 >
@@ -430,19 +433,36 @@ export default function Home() {
                     fontSize: 15,
                     color: "var(--gray-500)",
                     lineHeight: 1.7,
-                    marginBottom: 20,
+                    marginBottom: 18,
                   }}
                 >
                   {item.desc}
                 </p>
-                <p
-                  style={{
-                    fontSize: 13,
-                    color: "var(--gray-400)",
-                    fontStyle: "italic",
-                  }}
-                >
-                  <strong style={{ color: "var(--gray-600)" }}>Ideal for:</strong>{" "}
+                <ul style={{ listStyle: "none", marginBottom: 20 }}>
+                  {item.bullets.map((b) => (
+                    <li
+                      key={b}
+                      style={{
+                        display: "flex",
+                        gap: 10,
+                        fontSize: 14,
+                        color: "var(--gray-600)",
+                        marginBottom: 8,
+                      }}
+                    >
+                      <BadgeCheck
+                        size={16}
+                        color="var(--primary)"
+                        style={{ flexShrink: 0, marginTop: 3 }}
+                      />
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+                <p style={{ fontSize: 13, color: "var(--gray-400)", lineHeight: 1.6 }}>
+                  <strong style={{ color: "var(--gray-600)" }}>
+                    {item.idealLabel}:
+                  </strong>{" "}
                   {item.ideal}
                 </p>
               </div>
@@ -466,25 +486,10 @@ export default function Home() {
             }}
           >
             {testimonials.map((t) => (
-              <div
-                key={t.name}
-                className="card"
-                style={{ position: "relative" }}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    gap: 4,
-                    marginBottom: 12,
-                  }}
-                >
+              <div key={t.name} className="card">
+                <div style={{ display: "flex", gap: 4, marginBottom: 12 }}>
                   {[1, 2, 3, 4, 5].map((i) => (
-                    <Star
-                      key={i}
-                      size={16}
-                      color="var(--primary)"
-                      fill="var(--primary)"
-                    />
+                    <Star key={i} size={16} color="var(--primary)" fill="var(--primary)" />
                   ))}
                 </div>
                 <p
@@ -493,23 +498,27 @@ export default function Home() {
                     color: "var(--gray-600)",
                     lineHeight: 1.7,
                     marginBottom: 16,
-                    fontStyle: "italic",
                   }}
                 >
                   &ldquo;{t.text}&rdquo;
                 </p>
-                <p style={{ fontWeight: 600, color: "var(--gray-800)", fontSize: 15 }}>
+                <p style={{ fontWeight: 600, color: "var(--navy)", fontSize: 15 }}>
                   {t.name}
                 </p>
               </div>
             ))}
           </div>
+          <div style={{ textAlign: "center", marginTop: 40 }}>
+            <Link href="/reviews" className="btn-secondary">
+              See All Reviews <ArrowRight size={18} />
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="section" style={{ background: "var(--gray-50)" }}>
-        <div className="container" style={{ maxWidth: 720 }}>
+      <section className="section" style={{ background: "var(--primary-bg)" }}>
+        <div className="container" style={{ maxWidth: 760 }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-label">Got Questions?</span>
             <h2 className="section-title">We&apos;ve Got Answers!</h2>
@@ -520,7 +529,7 @@ export default function Home() {
                 key={faq.q}
                 style={{
                   background: "white",
-                  borderRadius: 12,
+                  borderRadius: "var(--radius)",
                   border: "1px solid var(--gray-200)",
                   overflow: "hidden",
                 }}
@@ -530,12 +539,13 @@ export default function Home() {
                     padding: "20px 24px",
                     fontSize: 16,
                     fontWeight: 600,
-                    color: "var(--gray-800)",
+                    color: "var(--navy)",
                     cursor: "pointer",
                     listStyle: "none",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "space-between",
+                    gap: 16,
                   }}
                 >
                   {faq.q}
@@ -554,6 +564,22 @@ export default function Home() {
               </details>
             ))}
           </div>
+          <p
+            style={{
+              textAlign: "center",
+              marginTop: 32,
+              fontSize: 15,
+              color: "var(--gray-500)",
+            }}
+          >
+            Feel free to mail us for any enquiries:{" "}
+            <a
+              href="mailto:info@quickzaps.in"
+              style={{ color: "var(--primary)", fontWeight: 600 }}
+            >
+              info@quickzaps.in
+            </a>
+          </p>
         </div>
       </section>
 
@@ -599,8 +625,8 @@ export default function Home() {
                 <h3
                   style={{
                     fontSize: 18,
-                    fontWeight: 600,
-                    color: "var(--gray-900)",
+                    fontWeight: 700,
+                    color: "var(--navy)",
                     marginBottom: 8,
                   }}
                 >

@@ -4,17 +4,17 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer style={{ background: "var(--gray-900)", color: "white" }}>
+    <footer style={{ background: "var(--navy)", color: "white" }}>
       {/* CTA Banner */}
       <div
         style={{
-          background: "linear-gradient(135deg, var(--primary), var(--primary-dark))",
-          padding: "48px 0",
+          background: "linear-gradient(135deg, var(--primary-dark), var(--primary) 70%)",
+          padding: "56px 0",
           textAlign: "center",
         }}
       >
         <div className="container">
-          <h2 style={{ fontSize: 28, fontWeight: 700, marginBottom: 8 }}>
+          <h2 style={{ fontSize: 32, fontWeight: 700, marginBottom: 8, letterSpacing: "-0.02em" }}>
             Join Thousands Already Earning with QuickZaps
           </h2>
           <p style={{ fontSize: 16, opacity: 0.9, marginBottom: 24 }}>
@@ -69,17 +69,17 @@ export default function Footer() {
               <Image src="/logo-icon.png" alt="QuickZaps" width={32} height={32} style={{ height: 28, width: "auto" }} />
               QuickZaps
             </Link>
-            <p style={{ color: "var(--gray-400)", fontSize: 14, lineHeight: 1.8 }}>
+            <p style={{ color: "rgba(255,255,255,0.62)", fontSize: 14, lineHeight: 1.8 }}>
               Empowering local shops and entrepreneurs with essential digital financial services.
             </p>
             <div style={{ marginTop: 20, display: "flex", flexDirection: "column", gap: 8 }}>
-              <span style={{ display: "flex", alignItems: "center", gap: 8, color: "var(--gray-400)", fontSize: 14 }}>
+              <span style={{ display: "flex", alignItems: "center", gap: 8, color: "rgba(255,255,255,0.62)", fontSize: 14 }}>
                 <Mail size={14} /> info@quickzaps.in
               </span>
-              <span style={{ display: "flex", alignItems: "center", gap: 8, color: "var(--gray-400)", fontSize: 14 }}>
+              <span style={{ display: "flex", alignItems: "center", gap: 8, color: "rgba(255,255,255,0.62)", fontSize: 14 }}>
                 <Phone size={14} /> +91 979-995-1484
               </span>
-              <span style={{ display: "flex", alignItems: "start", gap: 8, color: "var(--gray-400)", fontSize: 14 }}>
+              <span style={{ display: "flex", alignItems: "start", gap: 8, color: "rgba(255,255,255,0.62)", fontSize: 14 }}>
                 <MapPin size={14} style={{ flexShrink: 0, marginTop: 2 }} /> 929 Bhutani Alphathum, Sector 90, Noida, UP
               </span>
             </div>
@@ -93,7 +93,7 @@ export default function Footer() {
                 fontWeight: 600,
                 textTransform: "uppercase",
                 letterSpacing: 1,
-                color: "var(--gray-300)",
+                color: "rgba(255,255,255,0.85)",
                 marginBottom: 20,
               }}
             >
@@ -103,6 +103,7 @@ export default function Footer() {
               { label: "Home", href: "/" },
               { label: "About Us", href: "/about-us" },
               { label: "Services", href: "/services" },
+              { label: "AEPS", href: "/aeps" },
               { label: "Contact Us", href: "/contact-us" },
               { label: "Reviews", href: "/reviews" },
             ].map((link) => (
@@ -112,7 +113,7 @@ export default function Footer() {
                 style={{
                   display: "block",
                   padding: "6px 0",
-                  color: "var(--gray-400)",
+                  color: "rgba(255,255,255,0.62)",
                   textDecoration: "none",
                   fontSize: 14,
                   transition: "color 0.2s",
@@ -131,7 +132,7 @@ export default function Footer() {
                 fontWeight: 600,
                 textTransform: "uppercase",
                 letterSpacing: 1,
-                color: "var(--gray-300)",
+                color: "rgba(255,255,255,0.85)",
                 marginBottom: 20,
               }}
             >
@@ -150,7 +151,7 @@ export default function Footer() {
                 style={{
                   display: "block",
                   padding: "6px 0",
-                  color: "var(--gray-400)",
+                  color: "rgba(255,255,255,0.62)",
                   textDecoration: "none",
                   fontSize: 14,
                   transition: "color 0.2s",
@@ -169,7 +170,7 @@ export default function Footer() {
                 fontWeight: 600,
                 textTransform: "uppercase",
                 letterSpacing: 1,
-                color: "var(--gray-300)",
+                color: "rgba(255,255,255,0.85)",
                 marginBottom: 20,
               }}
             >
@@ -188,7 +189,7 @@ export default function Footer() {
                 style={{
                   display: "block",
                   padding: "6px 0",
-                  color: "var(--gray-400)",
+                  color: "rgba(255,255,255,0.62)",
                   textDecoration: "none",
                   fontSize: 14,
                   transition: "color 0.2s",
@@ -205,7 +206,7 @@ export default function Footer() {
             borderTop: "1px solid rgba(255,255,255,0.1)",
             paddingTop: 24,
             textAlign: "center",
-            color: "var(--gray-500)",
+            color: "rgba(255,255,255,0.5)",
             fontSize: 14,
           }}
         >

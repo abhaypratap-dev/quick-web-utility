@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://quickzaps.in";
+  const baseUrl = "https://quickzaps.net";
   const lastModified = new Date();
 
   const routes = [
@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about-us",
     "/services",
     "/quick-recharge-trade",
+    "/aeps",
     "/contact-us",
     "/blogs",
     "/reviews",
@@ -27,6 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified,
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : route === "/quick-recharge-trade" ? 0.9 : 0.7,
+    priority: route === "" ? 1 : route === "/quick-recharge-trade" || route === "/aeps" ? 0.9 : 0.7,
   }));
 }
