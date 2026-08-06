@@ -95,7 +95,7 @@ export default function TermsPage() {
           <p>We are not responsible for service interruptions caused by events beyond our control including natural disasters, government actions, or technical failures of third parties.</p>
 
           <h2>19. Governing Law</h2>
-          <p>These Terms are governed by the laws of India. Disputes shall be subject to the jurisdiction of courts in Noida/Gautam Buddh Nagar, Uttar Pradesh.</p>
+          <p>These Terms are governed by the laws of India. Disputes shall be subject to the jurisdiction of courts in Bikaner, Rajasthan.</p>
 
           <h2>20. Changes to Terms</h2>
           <p>We may update these Terms at any time. Continued use of services implies acceptance of revised Terms.</p>
@@ -104,7 +104,7 @@ export default function TermsPage() {
           <p>
             <strong>QuickZaps Business Solution Private Limited</strong><br />
             Email: support@quickzaps.co<br />
-            Address: 929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh<br />
+            Address: C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022<br />
             Phone: +91 979-995-1484
           </p>
         </div>

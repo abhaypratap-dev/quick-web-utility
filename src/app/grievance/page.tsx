@@ -23,7 +23,7 @@ export default function GrievancePage() {
           <ul>
             <li><strong>Email:</strong> support@quickzaps.co</li>
             <li><strong>Phone:</strong> +91 979-995-1484</li>
-            <li><strong>Mail:</strong> Grievance Officer, QuickZaps Business Solution Private Limited, 929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh</li>
+            <li><strong>Mail:</strong> Grievance Officer, QuickZaps Business Solution Private Limited, C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022</li>
           </ul>
 
           <h2>Resolution Timeline</h2>

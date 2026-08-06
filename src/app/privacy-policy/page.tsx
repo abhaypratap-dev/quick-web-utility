@@ -135,7 +135,7 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong>QuickZaps Business Solution Private Limited</strong><br />
             Email: contact@quickzaps.co<br />
-            Address: 929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh<br />
+            Address: C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022<br />
             Phone: +91 979-995-1484
           </p>
         </div>
