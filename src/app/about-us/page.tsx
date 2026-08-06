@@ -21,7 +21,7 @@ export default function AboutPage() {
         <div className="container" style={{ maxWidth: 800, textAlign: "center" }}>
           <p style={{ fontSize: 18, color: "var(--gray-600)", lineHeight: 1.8, marginBottom: 16 }}>
             While crores of Indians still lacked access to digital banking and financial tools, we built a platform to change that.
-            <strong style={{ color: "var(--gray-800)" }}> QuickZaps empowers local retailers, distributors, and individuals</strong> to offer secure, essential financial services — bridging the gap between Bharat and banking.
+            <strong style={{ color: "var(--gray-800)" }}> QuickZaps empowers local retailers and distributors</strong> to offer secure, essential financial services — bridging the gap between Bharat and banking.
           </p>
 
           {/* Stats */}

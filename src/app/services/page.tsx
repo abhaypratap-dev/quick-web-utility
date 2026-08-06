@@ -7,7 +7,7 @@ import { services } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "QuickZaps offers AEPS, Domestic Money Transfer, Cash Deposit & Withdrawal, Mini ATM, Bill Payments, Recharge, Travel, Insurance, ERP and Quick Recharge Trade — all from one platform.",
+    "QuickZaps offers AEPS, Domestic Money Transfer, Cash Deposit & Withdrawal, Mini ATM, Bill Payments, Recharge, Travel, Insurance & ERP — all from one platform.",
 };
 
 export default function ServicesPage() {
@@ -34,41 +34,14 @@ export default function ServicesPage() {
                     alignItems: "flex-start",
                     padding: 36,
                     borderRadius: "var(--radius-lg)",
-                    border: s.featured
-                      ? "1.5px solid var(--primary)"
-                      : "1px solid var(--gray-200)",
-                    background: s.featured ? "var(--primary-bg)" : "white",
-                    position: "relative",
+                    border: "1px solid var(--gray-200)",
+                    background: "white",
                     flexWrap: "wrap",
                   }}
                 >
-                  {s.featured && (
-                    <span
-                      style={{
-                        position: "absolute",
-                        top: -12,
-                        left: 28,
-                        background: "var(--primary)",
-                        color: "white",
-                        padding: "4px 16px",
-                        borderRadius: 20,
-                        fontSize: 11,
-                        fontWeight: 700,
-                        textTransform: "uppercase",
-                        letterSpacing: 1,
-                      }}
-                    >
-                      Featured
-                    </span>
-                  )}
                   <div
                     className="icon-badge"
-                    style={{
-                      width: 72,
-                      height: 72,
-                      borderRadius: 18,
-                      background: s.featured ? "white" : "var(--primary-light)",
-                    }}
+                    style={{ width: 72, height: 72, borderRadius: 18 }}
                   >
                     <Icon size={32} />
                   </div>
