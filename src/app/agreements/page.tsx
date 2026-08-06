@@ -99,12 +99,12 @@ export default function AgreementsPage() {
 
           <h2>12. Dispute Resolution</h2>
           <p>
-            Any disputes arising from tie-up service agreements shall first be attempted to be resolved through mutual negotiation. If unresolved, disputes shall be referred to arbitration in accordance with the Arbitration and Conciliation Act, 1996, with the seat of arbitration in Noida/Gautam Buddh Nagar, Uttar Pradesh.
+            Any disputes arising from tie-up service agreements shall first be attempted to be resolved through mutual negotiation. If unresolved, disputes shall be referred to arbitration in accordance with the Arbitration and Conciliation Act, 1996, with the seat of arbitration in Bikaner, Rajasthan.
           </p>
 
           <h2>13. Governing Law</h2>
           <p>
-            These terms and all tie-up service agreements are governed by the laws of India. Courts in Noida/Gautam Buddh Nagar, Uttar Pradesh shall have exclusive jurisdiction over any legal proceedings.
+            These terms and all tie-up service agreements are governed by the laws of India. Courts in Bikaner, Rajasthan shall have exclusive jurisdiction over any legal proceedings.
           </p>
 
           <h2>14. Amendments</h2>
@@ -117,7 +117,7 @@ export default function AgreementsPage() {
             For partnership inquiries or agreement-related questions, contact us at:<br />
             <strong>Email:</strong> contact@quickzaps.co<br />
             <strong>Phone:</strong> +91 979-995-1484<br />
-            <strong>Address:</strong> 929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh
+            <strong>Address:</strong> C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022
           </p>
         </div>
       </section>

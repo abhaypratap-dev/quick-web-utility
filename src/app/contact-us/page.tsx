@@ -34,7 +34,7 @@ export default function ContactPage() {
                 {[
                   { icon: <Mail size={20} />, label: "Email", value: "info@quickzaps.in", href: "mailto:info@quickzaps.in" },
                   { icon: <Phone size={20} />, label: "Phone", value: "+91 979-995-1484", href: "tel:+919799951484" },
-                  { icon: <MapPin size={20} />, label: "Address", value: "929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh" },
+                  { icon: <MapPin size={20} />, label: "Address", value: "C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022" },
                   { icon: <Clock size={20} />, label: "Business Hours", value: "Monday - Saturday, 10:00 AM - 7:00 PM IST" },
                 ].map((item) => (
                   <div key={item.label} style={{ display: "flex", gap: 16 }}>

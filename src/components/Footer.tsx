@@ -80,7 +80,7 @@ export default function Footer() {
                 <Phone size={14} /> +91 979-995-1484
               </span>
               <span style={{ display: "flex", alignItems: "start", gap: 8, color: "rgba(255,255,255,0.62)", fontSize: 14 }}>
-                <MapPin size={14} style={{ flexShrink: 0, marginTop: 2 }} /> 929 Bhutani Alphathum, Sector 90, Noida, UP
+                <MapPin size={14} style={{ flexShrink: 0, marginTop: 2 }} /> C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022
               </span>
             </div>
           </div>

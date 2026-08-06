@@ -106,7 +106,7 @@ export default function RiskManagementPage() {
             For risk management inquiries, contact us at:<br />
             <strong>Email:</strong> support@quickzaps.co<br />
             <strong>Phone:</strong> +91 979-995-1484<br />
-            <strong>Address:</strong> 929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh
+            <strong>Address:</strong> C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022
           </p>
         </div>
       </section>

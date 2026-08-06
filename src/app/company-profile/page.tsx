@@ -20,7 +20,7 @@ export default function CompanyProfilePage() {
         <div className="policy-content container">
           <h2>Company Overview</h2>
           <p>
-            QuickZaps Business Solution Private Limited is a technology-driven fintech company headquartered in Noida, Uttar Pradesh. We provide a unified digital platform enabling retailers, distributors, and individual entrepreneurs across India to offer essential financial and utility services to their communities.
+            QuickZaps Business Solution Private Limited is a technology-driven fintech company headquartered in Bikaner, Rajasthan. We provide a unified digital platform enabling retailers, distributors, and individual entrepreneurs across India to offer essential financial and utility services to their communities.
           </p>
           <p>
             Our platform processes bill payments, mobile and DTH recharges, travel bookings, insurance services, and cash management — serving as a bridge between urban digital infrastructure and the underserved populations of rural and semi-urban India.
@@ -74,7 +74,7 @@ export default function CompanyProfilePage() {
             <li><strong>Legal Name:</strong> QuickZaps Business Solution Private Limited</li>
             <li><strong>Type:</strong> Private Limited Company</li>
             <li><strong>Industry:</strong> Fintech / Digital Financial Services</li>
-            <li><strong>Registered Office:</strong> 929 Bhutani Alphathum, Sector 90, Noida, Uttar Pradesh, India</li>
+            <li><strong>Registered Office:</strong> C/O Ruchi Jain, Soni Market Ke Piche, Udasar, Bikaner, Rajasthan - 334022, India</li>
             <li><strong>Website:</strong> https://quickzaps.in</li>
             <li><strong>Contact Email:</strong> contact@quickzaps.co</li>
             <li><strong>Phone:</strong> +91 979-995-1484</li>
