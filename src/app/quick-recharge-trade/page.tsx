@@ -108,7 +108,7 @@ export default function QuickRechargeTradePage() {
                   Get Started <ArrowRight size={18} />
                 </Link>
                 <Link
-                  href="https://login.quickzaps.org/"
+                  href="https://app.quickzaps.net"
                   target="_blank"
                   style={{
                     display: "inline-flex",

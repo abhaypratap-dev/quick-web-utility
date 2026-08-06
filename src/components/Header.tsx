@@ -179,7 +179,7 @@ export default function Header() {
           </div>
 
           <Link
-            href="https://login.quickzaps.org/"
+            href="https://app.quickzaps.net"
             target="_blank"
             style={{
               display: "flex",
@@ -280,7 +280,7 @@ export default function Header() {
           </details>
           <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
             <Link
-              href="https://login.quickzaps.org/"
+              href="https://app.quickzaps.net"
               target="_blank"
               className="btn-secondary"
               style={{ flex: 1, justifyContent: "center", padding: "10px 16px", fontSize: 14 }}
