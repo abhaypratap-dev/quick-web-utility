@@ -206,12 +206,43 @@ export default function Footer() {
           style={{
             borderTop: "1px solid rgba(255,255,255,0.1)",
             paddingTop: 24,
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: 24,
             textAlign: "center",
             color: "rgba(255,255,255,0.5)",
             fontSize: 14,
           }}
         >
-          QuickZaps Business Solution Private Limited &copy; {new Date().getFullYear()}. All rights reserved.
+          <span style={{ flex: "1 1 260px" }}>
+            QuickZaps Business Solution Private Limited &copy; {new Date().getFullYear()}. All rights reserved.
+          </span>
+
+          {/* D-U-N-S Registered seal */}
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 8 }}>
+            <div
+              style={{
+                background: "white",
+                borderRadius: 8,
+                padding: 8,
+                lineHeight: 0,
+                display: "inline-block",
+              }}
+            >
+              <iframe
+                title="D-U-N-S Registered"
+                src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
+                width={114}
+                height={97}
+                scrolling="no"
+                loading="lazy"
+                style={{ border: 0, display: "block" }}
+              />
+            </div>
+            <span style={{ fontSize: 12, color: "rgba(255,255,255,0.45)" }}>D-U-N-S&reg; Registered</span>
+          </div>
         </div>
       </div>
     </footer>
