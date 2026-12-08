@@ -1,8 +1,5 @@
 import {
-  Fingerprint,
   Send,
-  Landmark,
-  CreditCard,
   Receipt,
   Smartphone,
   Plane,
@@ -27,25 +24,6 @@ export interface Service {
 
 export const services: Service[] = [
   {
-    slug: "aeps",
-    icon: Fingerprint,
-    title: "Aadhaar Enabled Payment",
-    tagline: "AEPS — Banking With Just a Fingerprint",
-    short:
-      "Let customers withdraw money from their bank account using just their Aadhaar and fingerprint. No ATM card needed.",
-    desc: "Allow customers to withdraw money from their bank account using just their Aadhaar number and fingerprint. No ATM card, no debit card, no internet banking — convenient and secure banking for villages and remote areas.",
-    points: [
-      "Cash withdrawal using Aadhaar + fingerprint",
-      "Balance enquiry and mini statement",
-      "Aadhaar to Aadhaar fund transfer",
-      "Works with any Aadhaar-linked bank account",
-      "Secure biometric authentication via NPCI",
-    ],
-    ideal:
-      "Village shops, rural retailers, and any counter serving customers without ATM access.",
-    href: "/aeps",
-  },
-  {
     slug: "domestic-money-transfer",
     icon: Send,
     title: "Domestic Money Transfer",
@@ -62,43 +40,6 @@ export const services: Service[] = [
     ideal:
       "Shops serving migrant workers, families sending money home, and daily wage earners.",
     href: "/services#domestic-money-transfer",
-  },
-  {
-    slug: "cash-deposit-withdrawal",
-    icon: Landmark,
-    title: "Cash Deposit & Withdrawal",
-    tagline: "Run a Mini Bank From Your Counter",
-    short:
-      "Enable customers to deposit or withdraw cash at your shop, just like a mini bank.",
-    desc: "Enable customers to deposit or withdraw cash at your shop, just like a mini bank. Help them convert digital money into cash, or load cash into wallets and bank accounts easily.",
-    points: [
-      "Accept cash deposits into bank accounts and wallets",
-      "Cash withdrawal against digital balance",
-      "Instant settlement, no waiting time",
-      "Full transaction history in your dashboard",
-    ],
-    ideal:
-      "Kirana stores, mobile shops, and neighbourhood counters in areas with few bank branches.",
-    href: "/services#cash-deposit-withdrawal",
-  },
-  {
-    slug: "matm",
-    icon: CreditCard,
-    title: "Micro ATM (mATM)",
-    tagline: "Card-Based Withdrawal, No ATM Needed",
-    short:
-      "Turn your shop into a Micro ATM. Customers withdraw cash with their debit card while you earn commission.",
-    desc: "Turn your shop into a Micro ATM. Let customers withdraw cash, check balance, and deposit money using any bank's debit card — earn commission while helping people access banking close to home.",
-    points: [
-      "Debit card cash withdrawal via micro-ATM device",
-      "Balance enquiry for any bank card",
-      "Cash deposit against a linked bank account",
-      "Printed or SMS receipt for every transaction",
-      "Commission on every transaction",
-    ],
-    ideal:
-      "Retailers in towns and villages where the nearest ATM is far away or often out of cash.",
-    href: "/matm",
   },
   {
     slug: "bill-payments",

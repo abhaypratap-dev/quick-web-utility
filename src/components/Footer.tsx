@@ -103,8 +103,6 @@ export default function Footer() {
               { label: "Home", href: "/" },
               { label: "About Us", href: "/about-us" },
               { label: "Services", href: "/services" },
-              { label: "AEPS", href: "/aeps" },
-              { label: "mATM", href: "/matm" },
               { label: "Contact Us", href: "/contact-us" },
               { label: "Reviews", href: "/reviews" },
             ].map((link) => (

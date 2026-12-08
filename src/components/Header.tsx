@@ -9,8 +9,6 @@ const navLinks: { label: string; href: string; highlight?: boolean }[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about-us" },
   { label: "Services", href: "/services" },
-  { label: "AEPS", href: "/aeps" },
-  { label: "mATM", href: "/matm" },
   { label: "Blog", href: "/blogs" },
 ];
 

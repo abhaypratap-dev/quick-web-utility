@@ -86,7 +86,6 @@ export default function CompanyProfilePage() {
             <li>Mobile and DTH recharge across all major operators</li>
             <li>Domestic and international travel booking (trains, flights, buses)</li>
             <li>Insurance services (life, health, motor, general)</li>
-            <li>Secure cash deposit and withdrawal services</li>
             <li>RESTful API-based integration for third-party platforms</li>
           </ul>
 

@@ -93,7 +93,6 @@ export default function BusinessProfilePage() {
             <li><strong>Mobile & DTH Recharge:</strong> Instant prepaid/postpaid mobile and DTH recharges across all major telecom and DTH operators.</li>
             <li><strong>Travel Bookings:</strong> Book train, bus, and flight tickets through our integrated travel portal.</li>
             <li><strong>Insurance Services:</strong> Offer life, health, motor, and general insurance plans from top insurers with paperless onboarding.</li>
-            <li><strong>Cash Deposit & Withdrawal:</strong> Enable customers to deposit or withdraw cash through secure banking channels.</li>
           </ul>
 
           <h2>Technology & Integration</h2>

@@ -29,7 +29,6 @@ export default function AgreementsPage() {
             <li>Mobile and DTH recharge services</li>
             <li>Travel booking and ticketing services</li>
             <li>Insurance product distribution</li>
-            <li>Cash deposit and withdrawal services</li>
             <li>Technology and API integration services</li>
             <li>Banking correspondence and payment facilitation</li>
           </ul>

@@ -17,15 +17,10 @@ export const metadata: Metadata = {
     template: "%s | QuickZaps",
   },
   description:
-    "Empower your shop with QuickZaps — offer AEPS, Banking, Money Transfer, Bill Payments, Recharge, Travel & more. Earn more while serving your local community.",
+    "Empower your shop with QuickZaps — offer Money Transfer, Bill Payments, Recharge, Travel & more. Earn more while serving your local community.",
   keywords: [
     "QuickZaps",
-    "AEPS",
-    "Aadhaar Enabled Payment System",
     "domestic money transfer",
-    "mATM",
-    "micro ATM",
-    "cash withdrawal",
     "mobile recharge",
     "DTH recharge",
     "bill payments",
@@ -43,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QuickZaps - Banking, Bill Payments & More",
     description:
-      "Empower your shop with QuickZaps — offer AEPS, Banking, Money Transfer, Bill Payments, Recharge & Travel.",
+      "Empower your shop with QuickZaps — offer Money Transfer, Bill Payments, Recharge & Travel.",
     type: "website",
     url: "https://quickzaps.net",
     siteName: "QuickZaps",
@@ -53,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "QuickZaps - Banking, Bill Payments & More",
     description:
-      "Empower your shop with QuickZaps — offer AEPS, Banking, Money Transfer, Bill Payments, Recharge & Travel.",
+      "Empower your shop with QuickZaps — offer Money Transfer, Bill Payments, Recharge & Travel.",
   },
   robots: {
     index: true,

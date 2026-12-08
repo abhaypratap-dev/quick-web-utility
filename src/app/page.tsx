@@ -36,7 +36,7 @@ const personas = [
   },
   {
     title: "Retailer",
-    desc: "Offer essential digital services like money transfer, Aadhaar withdrawals, bill payments, and recharges directly from your shop. With QuickZaps, your store becomes a trusted service hub for your community — no extra investment required.",
+    desc: "Offer essential digital services like money transfer, bill payments, and recharges directly from your shop. With QuickZaps, your store becomes a trusted service hub for your community — no extra investment required.",
     bullets: [
       "Serve your local customers with convenience",
       "Earn commissions on every transaction",
@@ -78,19 +78,15 @@ const testimonials = [
 const faqs = [
   {
     q: "What is QuickZaps and how does it work?",
-    a: "QuickZaps is a B2B digital services platform that lets retailers and distributors offer services like AEPS, money transfers, bill payments, recharges, insurance, and travel bookings. You earn a commission on every transaction made through your account.",
+    a: "QuickZaps is a B2B digital services platform that lets retailers and distributors offer services like money transfers, bill payments, recharges, insurance, and travel bookings. You earn a commission on every transaction made through your account.",
   },
   {
     q: "Do I need to invest money to start?",
     a: "No. There is zero investment required. All you need is a smartphone (or computer) and an internet connection to get started.",
   },
   {
-    q: "What is AEPS and do I need a special device?",
-    a: "AEPS (Aadhaar Enabled Payment System) lets your customers withdraw cash, check their balance, and transfer funds using just their Aadhaar number and fingerprint — no ATM card needed. You will need a certified biometric fingerprint scanner, which we help you source and set up.",
-  },
-  {
     q: "What kind of services can I provide with QuickZaps?",
-    a: "You can offer AEPS and Aadhaar-enabled withdrawals, domestic money transfer, cash deposit & withdrawal, mATM (Micro ATM), utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop counter.",
+    a: "You can offer domestic money transfer, utility bill payments, mobile & DTH recharges, travel bookings, and insurance services — all from your shop counter.",
   },
   {
     q: "How do I earn money with QuickZaps?",
@@ -178,8 +174,8 @@ function ServiceMarquee({ items, reverse }: { items: typeof services; reverse?: 
 }
 
 export default function Home() {
-  const rowOne = services.slice(0, 5);
-  const rowTwo = services.slice(5);
+  const rowOne = services.slice(0, Math.ceil(services.length / 2));
+  const rowTwo = services.slice(Math.ceil(services.length / 2));
 
   return (
     <>
@@ -248,7 +244,7 @@ export default function Home() {
           <span className="section-label">Our Services</span>
           <h2 className="section-title">Everything Your Counter Needs</h2>
           <p className="section-subtitle">
-            From Aadhaar-enabled withdrawals to travel bookings — one platform,
+            From money transfers to travel bookings — one platform,
             every service your community asks for.
           </p>
         </div>
